@@ -11,9 +11,16 @@ void draw(){
   strokeWeight(1);
 
   //💡⬇️⬇️⬇️💡 Your Code For This Project Goes Here
-  
 
-  
+fill(253, 219, 184)
+stroke(225, 156, 114)
+ellipse(225,150,160,175)
+
+fill(85, 241, 240)
+ellipse(185,150,40,35)
+
+fill(85, 241, 240)
+ellipse(265,150,40,35)
 
 }
 
