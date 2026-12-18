@@ -12,15 +12,42 @@ void draw(){
 
   //💡⬇️⬇️⬇️💡 Your Code For This Project Goes Here
 
+//face
+
 fill(253, 219, 184)
 stroke(225, 156, 114)
 ellipse(225,150,160,175)
 
-fill(85, 241, 240)
+//eyes
+
+fill(255, 255, 255)
 ellipse(185,150,40,35)
 
 fill(85, 241, 240)
+ellipse(188,150,25,32)
+
+fill(255,255,255)
 ellipse(265,150,40,35)
+
+fill(85, 241, 240)
+ellipse(262,150,25,32)
+
+noFill()
+strokeWeight(4)
+stroke(1)
+ellipse(185,150,40,35)
+
+noFill()
+strokeWeight(4)
+stroke(1)
+ellipse(265,150,40,35)
+
+//Hairfront
+
+fill(20, 243, 199)
+stroke(19, 148, 110)
+triangle(225, 160, 225, 40, 194, 87)
+
 
 }
 
